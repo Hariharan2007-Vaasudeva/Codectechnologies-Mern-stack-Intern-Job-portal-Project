@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Careers",
+  "description": "A full-stack MERN job portal featuring job listings and applications, resume parsing and job matching, employer and candidate dashboards, admin moderation, and LinkedIn profile import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
